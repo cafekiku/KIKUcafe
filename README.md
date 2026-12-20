@@ -20,31 +20,20 @@ A simple and modern website for a **Cafe / Restaurant** where users can:
 - 🎨 **CSS3** → styling, layout, animations  
 - ⚡ **JavaScript** → interactivity & form validation  
 
----
 
 ## 🚀 Installation
 
 To run this project locally:
-
 1. Clone the repository:
    ```bash
    https://github.com/abolfazl-shadrouh/cafe-menu.git
-
 2. Open the project folder:
   cd cafe-menu
-
 3. Run the project by opening index.html in your browser.
 
----
-
 ## 👨‍💻 About Me
-
-Made with ❤️ by Abolfazl Shadrouh 💻 Full-Stack Developer
-And adjusted by AidenVu 
----
+Adjusted by Phan Hải
 
 ## 📜 License
-
 This project is under the MIT License ✅
-
 Feel free to use, share, and improve it with proper credit 🙌
