@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Hút Coffee Bar</title>
+  <title>KIKU Cafe</title>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,7 +25,7 @@
   <!-- Header & Navigation -->
   <header class="hero-section">
     <nav aria-label="Primary">
-      <div class="logo">HÚT COFFEE BAR</div>
+      <div class="logo">KIKU CAFE</div>
       <ul>
         <li><a href="#menu">Menu</a></li>
         <li><a href="#contact">Liên hệ</a></li>
@@ -49,8 +49,8 @@
     </nav>
 
     <div class="hero-text">
-      <h1>Hút Coffee Bar</h1>
-      <p>Không cầu kỳ, không phô trương. Hút mang đến những ly cà phê gọn gàng cho nhịp sống bận rộn, nhưng vẫn giữ lại chất riêng trong từng ngụm</p>
+      <h1>KIKU Cafe</h1>
+      <p>Từ những hạt cà phê nơi núi rừng Sơn La, KIKU chắt lọc tinh hoa đất trời, trân trọng từng giá trị nguyên bản để tạo nên bản giao hưởng hương vị trong mỗi tách cà phê.</p>
     </div>
   </header>
 
@@ -63,265 +63,668 @@
             <!-- Filters -->
             <div class="menu-filters animate-on-scroll">
                 <button class="filter-btn active" data-filter="all">TẤT CẢ</button>
-                <button class="filter-btn" data-filter="new">NEW</button>
-                <button class="filter-btn" data-filter="coffee">GU MẠNH MẼ</button>
-                <button class="filter-btn" data-filter="breakfast">GU NHẸ NHÀNG</button>
-                <button class="filter-btn" data-filter="restaurant">COLDBREW</button>
-                <button class="filter-btn" data-filter="milk">SỮA TƯƠI</button>
+                <button class="filter-btn" data-filter="best-seller">BEST SELLER</button>
+                <button class="filter-btn" data-filter="matcha">MATCHA</button>
+                <button class="filter-btn" data-filter="tea">TRÀ HOA QUẢ</button>
+                <button class="filter-btn" data-filter="coffee">CÀ PHÊ PHA MÁY</button>
+                <button class="filter-btn" data-filter="non-coffee">NON COFFEE</button>
+                <button class="filter-btn" data-filter="coldbrew">COLD BREW COFFEE</button>
+                <button class="filter-btn" data-filter="kemdecuoi">KEM DẺ CƯỜI</button>
+                <button class="filter-btn" data-filter="trasua">TRÀ SỮA</button>
+                <button class="filter-btn" data-filter="homemade">HOME MADE CAKE
+                        (Từ thứ 5 đến Chủ Nhật hàng tuần)
+                </button>
             </div>
 
             <!-- Menu Grid -->
             <div class="menu-grid">
-                <!-- NEW Items -->
-                <div class="menu-item animate-on-scroll" data-category="new">
-                    <img src="hinh/cfKemDeo.jpg" alt="Double espresso" class="menu-item-img">
+                <!-- BEST SELLER Items -->
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/denda.png" alt="Cà phê đen" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>CÀ PHÊ KEM DẺO</h3>
-                        <p>Cà phê đậm vị kết hợp cùng lớp kem dẻo béo mịn, mang đến hương thơm đặc trưng, vị ngọt dịu và hậu vị đầy lôi cuốn.</p>
+                        <h3>CÀ PHÊ ĐEN</h3>
+                        <p>HẠT ARABICA/ HẠT ROBUSTA (NÓNG/ĐÁ)</p>
                         <div class="menu-item-footer">
                             <span class="price">25,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <!--
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="assets/cappuccino.WebP" alt="cappuccino" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>Cappuccino</h3>
-                        <p>Smooth combination of espresso, steamed milk, and a thick layer of velvety foam, offering a balanced rich flavor.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">$3.80</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="assets/hot-chocolate.WebP" alt="Hot chocolate" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>Hot chocolate</h3>
-                        <p>Creamy and comforting drink made with steamed milk and rich chocolate, topped with a light froth or whipped cream.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">$3.50</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
                 
-                <!-- GU MẠNH MẼ Items -->
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="hinh/cfDen.jpg" alt="Double espresso" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/nauda.png" alt="Cà phê nâu" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>ĐEN ĐÁ</h3>
-                        <p>Cà phê đen nguyên chất được pha từ hạt cà phê rang xay, mang đến hương vị đậm đà, hậu vị mạnh mẽ cùng hương thơm đặc trưng.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">20,000 VNĐ</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="hinh/cfSuaDa.jpg" alt="specialty espresso" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>SỮA ĐÁ</h3>
-                        <p>Cà phê sữa đá được pha từ cà phê và sữa, tạo nên hương vị hài hòa giữa vị đắng nhẹ và vị ngọt béo, phù hợp để thưởng thức mỗi ngày.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">23,000 VNĐ</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="hinh/Bacxiu.jpg" alt="Caramel Latte" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>BẠC XỈU</h3>
-                        <p>Bạc xỉu là sự kết hợp hài hòa giữa sữa và cà phê, mang đến hương vị béo ngậy, thơm nhẹ và hậu vị êm dịu.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">25,000 VNĐ</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <!--
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="assets/cappuccino.WebP" alt="cappuccino" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>Cappuccino</h3>
-                        <p>Smooth combination of espresso, steamed milk, and a thick layer of velvety foam, offering a balanced rich flavor.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">$3.80</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="coffee">
-                    <img src="assets/hot-chocolate.WebP" alt="Hot chocolate" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>Hot chocolate</h3>
-                        <p>Creamy and comforting drink made with steamed milk and rich chocolate, topped with a light froth or whipped cream.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">$3.50</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                
--->
-
-                <!-- GU NHẸ NHÀNG Items -->
-                <div class="menu-item animate-on-scroll" data-category="breakfast">
-                    <img src="hinh/cfSuatuoi.jpg" alt="Iranian breakfast" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>CÀ PHÊ SỮA TƯƠI</h3>
-                        <p>Sự kết hợp giữa cà phê đậm vị và sữa tươi béo mịn, mang đến hương vị hài hòa, thơm ngon và dễ thưởng thức.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">23,000 VNĐ</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="breakfast">
-                    <img src="hinh/cfMuoi.jpg" alt="Sausage breakfast" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>CÀ PHÊ MUỐI</h3>
-                        <p>Cà phê đậm đà hòa quyện cùng lớp kem muối béo mịn, tạo nên hương vị mặn ngọt cân bằng và hậu vị đầy cuốn hút.</p>
-                        <div class="menu-item-footer">
-                            <span class="price">28,000 VNĐ</span>
-                            <button class="add-to-cart-btn">+</button>
-                        </div>
-                    </div>
-                </div>
-                <div class="menu-item animate-on-scroll" data-category="breakfast">
-                    <img src="hinh/mochaSocola.jpg" alt="Pomodora breakfast" class="menu-item-img">
-                    <div class="menu-item-content">
-                        <h3>MOCHA SÔ-CÔ-LA</h3>
-                        <p>Sự hòa quyện giữa cà phê, sô-cô-la và sữa, mang đến hương vị đậm đà, ngọt dịu cùng hương thơm hấp dẫn.</p>
+                        <h3>CÀ PHÊ NÂU</h3>
+                        <p>HẠT ARABICA/ HẠT ROBUSTA (NÓNG/ĐÁ)</p>
                         <div class="menu-item-footer">
                             <span class="price">30,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <!-- 
-                <div class="menu-item animate-on-scroll" data-category="breakfast">
-                    <img src="assets/American-breakfast.WebP" alt="American breakfast" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/bacxiu.png" alt="Cà phê bạc xỉu" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>American breakfast</h3>
-                        <p>Hearty breakfast platter including eggs, bacon or sausage, toast or pancakes, and optional sides like hash browns.</p>
+                        <h3>CÀ PHÊ BẠC XỈU</h3>
+                        <p>HẠT ARABICA/ HẠT ROBUSTA (NÓNG/ĐÁ)</p>
                         <div class="menu-item-footer">
-                            <span class="price">$8.00</span>
+                            <span class="price">35,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <div class="menu-item animate-on-scroll" data-category="breakfast">
-                    <img src="assets/english-breakfast.WebP" alt="English breakfast" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cfkembeo.png" alt="Cà phê kem béo" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>English breakfast</h3>
-                        <p>Traditional English breakfast featuring eggs, sausages, bacon, baked beans, grilled tomatoes, mushrooms, and toast.</p>
+                        <h3>CÀ PHÊ KEM BÉO</h3>
+                        <p>NÓNG/ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">$8.50</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                -->
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cfmuoi.png" alt="Cà phê muối" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ MUỐI </h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cftiramisu.png" alt="Cà phê tiramisu" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ TIRAMISU</h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cfkemtrung.png" alt="Cà phê kem trứng" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ KEM TRỨNG</h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cfkemcheese.png" alt="Cà phê kem cheese" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ KEM CHEESE</h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/phindihanhnhan.png" alt="Phin di hạnh nhân" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>PHIN DI HẠNH NHÂN</h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cotduadaxay.png" alt="Cà phê cốt dừa" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ CỐT DỪA</h3>
+                        <p>ĐÁ XAY</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="best-seller">
+                    <img src="hinh/cfcacaonong.png" alt="Cà phê/ Cacao trứng gà" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CÀ PHÊ/ CACAO TRỨNG GÀ</h3>
+                        <p>NÓNG/ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                
 
-                <!-- COLDBREW Items -->
-                 <div class="menu-item animate-on-scroll" data-category="restaurant">
-                    <img src="hinh/coldbrew.jpg" alt="Shredded kebab" class="menu-item-img">
+                <!-- CÀ PHÊ PHA MÁY Items -->
+                <div class="menu-item animate-on-scroll" data-category="coffee">
+                    <img src="hinh/espresso.png" alt="Espresso" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>COLD BREW NGUYÊN CHẤT</h3>
-                        <p>Vị thuần cà phê. Cà phê 100% Arabica ủ lạnh trong nhiều giờ, mang đến hương vị thanh mượt, ít đắng và hậu vị dịu nhẹ.</p>
+                        <h3>ESPRESSO</h3>
+                        <p>NÓNG</p>
+                        <div class="menu-item-footer">
+                            <span class="price">25,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="coffee">
+                    <img src="hinh/americano.png" alt="AMERICANO" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>AMERICANO</h3>
+                        <p>NÓNG/ĐÁ</p>
                         <div class="menu-item-footer">
                             <span class="price">30,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <div class="menu-item animate-on-scroll" data-category="restaurant">
-                    <img src="hinh/ColdbrewCam.jpg" alt="Grilled chicken" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="coffee">
+                    <img src="hinh/latte.png" alt="Latte" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>COLD BREW CAM</h3>
-                        <p>Cold Brew kết hợp cùng vị cam tươi thanh mát, tạo nên thức uống chua ngọt nhẹ nhàng và đầy sảng khoái.</p>
+                        <h3>LATTE</h3>
+                        <p>NÓNG/ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">35,000 VNĐ</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <div class="menu-item animate-on-scroll" data-category="restaurant">
-                    <img src="hinh/ColdbrewVai.jpg" alt="Rice" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="coffee">
+                    <img src="hinh/capuchino.png" alt="Capuchino" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>COLD BREW VẢI</h3>
-                        <p>Cold Brew hòa quyện cùng vị vải ngọt thanh, mang đến hương thơm tự nhiên và cảm giác tươi mát.</p>
+                        <h3>CAPUCHINO</h3>
+                        <p>NÓNG/ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">35,000 VNĐ</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <!--
-                <div class="menu-item animate-on-scroll" data-category="restaurant">
-                    <img src="assets/Grilled-chicken-breast.WebP" alt="Grilled chicken breast" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="coffee">
+                    <img src="hinh/lattecaramelmuoi.png" alt="Latte caramel muối" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>Grilled chicken breast</h3>
-                        <p>Lean and tender grilled chicken breast, seasoned with herbs and spices, served with a side of vegetables or rice.</p>
+                        <h3>LATTE CARAMEL MUỐI</h3>
+                        <p></p>
                         <div class="menu-item-footer">
-                            <span class="price">$12.50</span>
+                            <span class="price">45,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
-                </div>
-                -->
+                </div>              
 
-                <!-- SỮA TƯƠI Items -->
-                 <div class="menu-item animate-on-scroll" data-category="milk">
-                    <img src="hinh/matchaLatte.jpg" alt="Shredded kebab" class="menu-item-img">
+                <!-- MATCHA Items -->
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchalatte.png" alt="Matcha Latte" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>MATCHA LATTE</h3>
-                        <p>Matcha nguyên chất kết hợp cùng sữa tươi béo mịn, tạo nên hương vị thanh nhẹ, thơm ngậy và cân bằng</p>
+                        <h3>MATCHA LATTE/ HOJICHA LATTE</h3>
+                        <p>NÓNG/ ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">25,000 VNĐ</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <div class="menu-item animate-on-scroll" data-category="milk">
-                    <img src="hinh/socolaSuatuoi.jpg" alt="Grilled chicken" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchatofu.png" alt="Matcha Tofu" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>SÔ-CÔ-LA SỮA TƯƠI</h3>
-                        <p>Sô-cô-la đậm vị hòa quyện cùng sữa tươi béo mịn, mang đến hương vị ngọt ngào, thơm ngon và ấm áp.</p>
+                        <h3>MATCHA TOFU/ HOJICHA TOFU</h3>
+                        <p>NÓNG/ ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">25,000 VNĐ</span>
+                            <span class="price">45,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <div class="menu-item animate-on-scroll" data-category="milk">
-                    <img src="hinh/nhaiSuaTuoi.jpg" alt="Rice" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchanuocdua.png" alt="Matcha Nước Dừa" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>NHÀI SỮA TƯƠI</h3>
-                        <p>Trà nhài thơm dịu kết hợp cùng sữa tươi béo mịn, tạo nên hương vị thanh mát, nhẹ nhàng và dễ uống.</p>
+                        <h3>MATCHA NƯỚC DỪA</h3>
+                        <p>ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">23,000 VNĐ</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                <!--
-                <div class="menu-item animate-on-scroll" data-category="milk">
-                    <img src="assets/Grilled-chicken-breast.WebP" alt="Grilled chicken breast" class="menu-item-img">
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchacotdua.png" alt="Matcha Cốt Dừa" class="menu-item-img">
                     <div class="menu-item-content">
-                        <h3>Grilled chicken breast</h3>
-                        <p>Lean and tender grilled chicken breast, seasoned with herbs and spices, served with a side of vegetables or rice.</p>
+                        <h3>MATCHA CỐT DỪA</h3>
+                        <p>ẤM/ ĐÁ</p>
                         <div class="menu-item-footer">
-                            <span class="price">$12.50</span>
+                            <span class="price">40,000 VNĐ</span>
                             <button class="add-to-cart-btn">+</button>
                         </div>
                     </div>
                 </div>
-                -->
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchakembeo.png" alt="Matcha Kem Béo" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA KEM BÉO</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchakemcheese.png" alt="Matcha Kem Cheese" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA KEM CHEESE</h3>
+                        <p>ẤM/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchatiramisu.png" alt="Matcha TIRAMISU" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA TIRAMISU</h3>
+                        <p>ẤM/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchasendua.png" alt="Matcha Sen Dừa" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>SEN DỪA MATCHA</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="matcha">
+                    <img src="hinh/matchadau.png" alt="Matcha Dâu Tây" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA DÂU TÂY</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trà trái cây Items -->
+                 <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/tramangcau.png" alt="Trà Mãng Cầu" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ MÃNG CẦU (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/tramangcauchanhday.png" alt="Trà Mãng Cầu Chanh Leo" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ MÃNG CẦU CHANH LEO (700ml)</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/trasimo.png" alt="Trà si mơ" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ SI MƠ (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/tracascara.png" alt="Trà CASCARA" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ CASCARA (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/traquyt.png" alt="Trà QUÝT" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ QUÝT (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/traxoai.png" alt="Trà XOÀI" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ XOÀI (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/travaiduahau.png" alt="Trà VẢI DƯA HẤU" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ VẢI DƯA HẤU (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/trathachvai.png" alt="Trà THẠCH VẢI" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ THẠCH VẢI (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/tranhietdoi.png" alt="Trà NHIỆT ĐỚI" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ NHIỆT ĐỚI (700ml)</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/traolongsenvang.png" alt="Trà Ô Long Sen Vàng" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ Ô LONG SEN VÀNG</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/traolongdao.png" alt="Trà Ô Long Đào" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ Ô LONG ĐÀO (500ml)</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/trataobacha.png" alt="Trà Táo Bạc Hà" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ TÁO BẠC HÀ</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="tea">
+                    <img src="hinh/tradaosua.png" alt="Trà Đào Sữa" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ ĐÀO SỮA</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- NON Coffee Items -->
+                 <div class="menu-item animate-on-scroll" data-category="non-coffee">
+                    <img src="hinh/epduahau.png" alt="Ép dưa hấu" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>ÉP DƯA HẤU</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="non-coffee">
+                    <img src="hinh/epxoaidua.png" alt="Ép xoài dừa" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>ÉP XOÀI DỨA</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="non-coffee">
+                    <img src="hinh/epcam.png" alt="Ép cam" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>ÉP CAM</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="non-coffee">
+                    <img src="hinh/chanhtuoi.png" alt="Ép chanh tươi" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CHANH TƯƠI</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">30,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="non-coffee">
+                    <img src="hinh/sinhtoxoai.png" alt="Sinh tố xoài" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>SINH TỐ XOÀI</h3>
+                        <p>ĐÁ XAY</p>
+                        <div class="menu-item-footer">
+                            <span class="price">50,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                
+
+                <!-- COLD BREW Items -->
+                <div class="menu-item animate-on-scroll" data-category="coldbrew">
+                    <img src="hinh/coldbrewmomuoi.png" alt="COLD BREW MƠ MUỐI" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>COLD BREW MƠ MUỐI</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="coldbrew">
+                    <img src="hinh/coldbrewdua.png" alt="COLD BREW DỨA" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>COLD BREW DỨA</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="coldbrew">
+                    <img src="hinh/coldbrewchanhvang.png" alt="COLD BREW CHANH VÀNG" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>COLD BREW CHANH VÀNG</h3>
+                        <p>ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- KEM DẺ CƯỜI Items -->
+                <div class="menu-item animate-on-scroll" data-category="kemdecuoi">
+                    <img src="hinh/matchakemde.png" alt="MATCHA KEM DẺ" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA KEM DẺ</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="kemdecuoi">
+                    <img src="hinh/suaduakemde.png" alt="SỮA DỪA KEM DẺ" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>SỮA DỪA KEM DẺ</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="kemdecuoi">
+                    <img src="hinh/thanhnhaikemde.png" alt="THANH NHÀI KEM DẺ" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>THANH NHÀI KEM DẺ</h3>
+                        <p>NÓNG</p>
+                        <div class="menu-item-footer">
+                            <span class="price">35,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TRÀ SỮA Items -->
+                <div class="menu-item animate-on-scroll" data-category="trasua">
+                    <img src="hinh/trasuanhaikemtrung.png" alt="TRÀ SỮA NHÀI KEM TRỨNG" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TRÀ SỮA NHÀI KEM TRỨNG</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="trasua">
+                    <img src="hinh/hongtratiramisu.png" alt="HỒNG TRÀ KEM TIRAMISU" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>HỒNG TRÀ KEM TIRAMISU</h3>
+                        <p>NÓNG/ ĐÁ</p>
+                        <div class="menu-item-footer">
+                            <span class="price">40,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- HOME MADE CAKE Items -->
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/tiramisu.png" alt="TIRAMISU" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>TIRAMISU</h3>
+                        <p></p>
+                        <div class="menu-item-footer">
+                            <span class="price">50,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/cheesecake.png" alt="CHEESE CAKE" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CHEESE CAKE</h3>
+                        <p>Bánh phô mai nướng chảy</p>
+                        <div class="menu-item-footer">
+                            <span class="price">45,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/matchacheesecake.png" alt="MATCHA CHEESE CAKE" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>MATCHA CHEESE CAKE</h3>
+                        <p>Bánh phô mai nướng vị Matcha</p>
+                        <div class="menu-item-footer">
+                            <span class="price">50,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/banhsocola.png" alt="CHOCOLATE CAKE" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>CHOCOLATE CAKE</h3>
+                        <p>Bánh Sô cô la</p>
+                        <div class="menu-item-footer">
+                            <span class="price">70,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/lemoncake.png" alt="LEMON CAKE" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>LEMON CAKE</h3>
+                        <p>Bánh chanh vàng</p>
+                        <div class="menu-item-footer">
+                            <span class="price">80,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item animate-on-scroll" data-category="homemade">
+                    <img src="hinh/banhchuoi.png" alt="BANANA CAKE" class="menu-item-img">
+                    <div class="menu-item-content">
+                        <h3>BANANA CAKE</h3>
+                        <p>Bánh chuối</p>
+                        <div class="menu-item-footer">
+                            <span class="price">60,000 VNĐ</span>
+                            <button class="add-to-cart-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
     </main>
@@ -329,15 +732,13 @@
     <!-- Footer -->
    <footer id="contact" class="site-footer animate-on-scroll">
     <div class="footer-content">
-        <h1 class="logo footer-title">HÚT COFFEE BAR</h1>
+        <h1 class="logo footer-title">KIKU COFFEE & CAKE</h1>
        
-        <p><i class="fa-solid fa-location-dot"></i> 265A Nguyễn Văn Đậu, phường Bình Lợi Trung, TP. Hồ Chí Minh</p>
+        <p><i class="fa-solid fa-location-dot"></i> 08 ngõ 6, ngách 1, đường Hoàng Quốc Việt, Tô Hiệu, TP. Sơn La (Sau khách sạn Sao Xanh 3)</p>
 
-        <p><i class="fa-regular fa-clock"></i> Thứ Hai - Thứ Sáu: 06:00 - 14:00</p>
+        <p><i class="fa-regular fa-clock"></i> Open Daily: 7h30 - 23h00</p>
 
-        <p><i class="fa-regular fa-clock"></i> Thứ Bảy: 06:00 - 12:00</p>
-
-        <p><i class="fa-solid fa-phone"></i> 090 399 7814</p>
+        <p><i class="fa-solid fa-phone"></i> 0362 137 236</p>
       
 
       <!-- Social Links -->
@@ -345,18 +746,19 @@
             <!-- 
             <a href="https://www.instagram.com/abolfazl_shadrouh?igsh=NW1pZXFjbWpjazl0" target="_blank" class="social-btn"><i class="fab fa-instagram"></i></a> 
             <a href="https://t.me/shadrouh" target="_blank" class="social-btn"><i class="fab fa-telegram-plane"></i></a>
-            -->
-            <a href="https://www.facebook.com/hutcoffeebar" target="_blank" class="social-btn"><i class="fab fa-facebook-f"></i></a>
             <a href="https://www.tiktok.com/@hut.coffee.bar" target="_blank" class="social-btn"><i class="fab fa-tiktok"></i></a>
-
+            -->
+            <a href="https://www.facebook.com/KIKUCafe.SonLa" target="_blank" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://share.google/I3t0Ya0wMrzgZzoVz" target="_blank" class="social-btn"><i class="fas fa-map-location-dot"></i></a>
+            
         </div>
 
     <p class="copyright">
-    © 2026 HÚT COFFEE BAR. All rights reserved.
+    © 2021 KIKU COFFEE & CAKE. All rights reserved.
     </p>
     <p class="copyright">
     Designed & Developed by 
-  <a href="https://www.facebook.com/vuhoanganh6401" target="_blank" class="animated-name">AIDEN VU 🐳🐳🐳</a>
+  <a href="https://www.facebook.com/phanhaii.4396" target="_blank" class="animated-name">PHAN HẢI 🦈🦈🦈</a>
     </p>
     </div>
   </footer>
